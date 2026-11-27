@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtueTube</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">▶ VirtueTube</div>
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-item" type="button" data-page="home"><span>Home</span></button>
+          <button class="nav-item" type="button" data-page="trending"><span>Trending</span></button>
+          <button class="nav-item" type="button" data-page="liked"><span>Liked</span></button>
+          <button class="nav-item" type="button" data-page="history"><span>History</span></button>
+        </nav>
+        <section id="sidebarRecommendations" class="sidebar-recommendations" hidden>
+          <h2>Up next</h2>
+          <div id="sidebarRecommendationList" class="sidebar-recommendation-list"></div>
+        </section>
+        <div class="ad-slot ad-slot--sidebar" aria-hidden="true"></div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="search">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+            <label class="visually-hidden" for="searchInput">Search videos</label>
+            <input id="searchInput" type="search" placeholder="Search videos" />
+            <button id="searchClear" class="search-clear" type="button" aria-label="Clear search">×</button>
+          </div>
+        </header>
+
+        <section id="feed" class="feed"></section>
+        <section id="watch" class="watch-page" hidden></section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
